@@ -1,0 +1,1 @@
+Вікі / Wiki: [GNU AGPL v3](https://github.com/iveresk/one-more-orbit/blob/main/LICENSE). Гра, її код, графіка, музика й звуки — усі права збережено. / The game, its code, artwork, music and sounds: all rights reserved.
